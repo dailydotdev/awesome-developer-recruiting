@@ -90,6 +90,7 @@ Developer recruiting is a specialized discipline. Generic recruiting tools often
 - [HiPeople](https://www.hipeople.io) - Reference checking and talent assessment platform with automated candidate verification.
 - [AlgoExpert](https://www.algoexpert.io) - Structured preparation platform for algorithm and system design interviews.
 - [HackerEarth](https://www.hackerearth.com) - Technical hiring platform with coding challenges, hackathons, and assessment analytics.
+- [DiffDojo for Hiring](https://diffdojo.com/hiring/) - Code review test where candidates review three realistic pull requests and the interviewer gets their comments, misses and follow-up questions.
 
 ## Job Boards for Developers
 
