@@ -110,6 +110,7 @@ Developer recruiting is a specialized discipline. Generic recruiting tools often
 - [Himalayas](https://himalayas.app) - Remote job board with company profiles, salary data, and timezone filters.
 - [Authentic Jobs](https://authenticjobs.com) - Job board focused on web and creative technology roles.
 - [Remotive](https://remotive.com) - Remote job board with a developer community and weekly newsletter covering engineering roles.
+- [CareerBoom](https://careerboom.ai) - AI job search platform with resume and cover letter builders, job matching, and auto-apply.
 
 ## CRM and Outreach
 
