@@ -36,6 +36,7 @@ Developer recruiting is a specialized discipline. Generic recruiting tools often
 - [daily.dev Recruiter](https://recruiter.daily.dev) - Recruiting platform built on a network of millions of developers, using reading and skill signals for sourcing passive talent.
 - [SeekOut](https://seekout.com) - Talent search tool that aggregates technical profile data from multiple public sources.
 - [hireEZ](https://hireez.com) - Sourcing platform with Boolean search across open web profiles.
+- [Graviola](https://graviola.dev/product) - People-search and candidate-sourcing tool with profile filters for job, company, location, skills, and education.
 - [Hired](https://hired.com) - Hiring marketplace where candidates set expectations and companies send interview requests.
 - [Toptal](https://www.toptal.com) - Freelance network for contract and full-time developer roles.
 - [Turing](https://www.turing.com) - Platform for sourcing remote software engineers.
