@@ -141,6 +141,7 @@ Developer recruiting is a specialized discipline. Generic recruiting tools often
 - [Pramp](https://www.pramp.com) - Free peer-to-peer mock interview platform for practicing coding and system design interviews.
 - [GoodTime](https://goodtime.io) - Interview scheduling automation with intelligent panel selection, timezone handling, and load balancing.
 - [ModernLoop](https://www.modernloop.com) - Interview coordination platform that automates scheduling workflows and ATS syncing.
+- [CloudInterview](https://cloudinterview.ai/interview-outsourcing) - Conversational AI interviews plus on-demand expert technical interviews with rubric scorecards and recordings.
 
 ## AI Recruiting Tools
 
