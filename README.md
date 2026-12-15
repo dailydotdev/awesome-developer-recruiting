@@ -225,6 +225,7 @@ Developer recruiting is a specialized discipline. Generic recruiting tools often
 - [OpenCATS](https://www.opencats.org) - Open-source applicant tracking system for candidate and job management.
 - [OpenResume](https://www.open-resume.com) - Open-source resume builder with ATS-focused formatting.
 - [RxResume](https://rxresu.me) - Free and open-source resume builder with customizable templates and JSON export.
+- [Structured Interview Rubrics & Question Bank](https://github.com/infyva-ai/interview-rubrics) - Free, MIT-licensed interview questions and 1 to 5 anchored scoring rubrics for software engineer, DevOps engineer, and data scientist roles, in Markdown, JSON and CSV.
 
 ## Newsletters
 
