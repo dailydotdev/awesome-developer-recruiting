@@ -103,6 +103,7 @@ Developer recruiting is a specialized discipline. Generic recruiting tools often
 - [Working Nomads](https://www.workingnomads.com/jobs) - Remote job board with engineering and product categories.
 - [4 Day Week](https://4dayweek.io) - Job board for companies offering four-day work schedules.
 - [dev.to Listings](https://dev.to/listings) - Job listings posted through the DEV community platform.
+- [DeveloperJobs.io](https://developerjobs.io/) - Specialist software engineering and developer job board with remote filters and quarterly hiring reports.
 - [LinkedIn Jobs](https://www.linkedin.com/jobs) - Job marketplace with broad filters for technical roles.
 - [Work at a Startup](https://www.workatastartup.com) - Y Combinator job board for engineering roles at YC-backed companies.
 - [Climatebase](https://climatebase.org) - Job board for climate tech roles, including software engineering positions.
