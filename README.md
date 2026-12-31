@@ -104,7 +104,7 @@ Developer recruiting is a specialized discipline. Generic recruiting tools often
 - [4 Day Week](https://4dayweek.io) - Job board for companies offering four-day work schedules.
 - [dev.to Listings](https://dev.to/listings) - Job listings posted through the DEV community platform.
 - [LinkedIn Jobs](https://www.linkedin.com/jobs) - Job marketplace with broad filters for technical roles.
-- [Work at a Startup](https://www.workatastartup.com) - Y Combinator job board for engineering roles at YC-backed companies.
+- [Work at a Startup](https://www.ycombinator.com/jobs) - Y Combinator job board for engineering roles at YC-backed companies.
 - [Climatebase](https://climatebase.org) - Job board for climate tech roles, including software engineering positions.
 - [JavaScript.Jobs](https://javascript.jobs) - Job board dedicated to JavaScript and frontend engineering positions.
 - [Himalayas](https://himalayas.app) - Remote job board with company profiles, salary data, and timezone filters.
