@@ -146,6 +146,7 @@ Developer recruiting is a specialized discipline. Generic recruiting tools often
 
 *Tools that use AI for sourcing, screening, and hiring workflows.*
 
+- [ATS Jobs & Hiring Intent MCP](https://apify.com/everlasting_card/ats-hiring-intent-mcp) - Pure-HTTP career-board intelligence and MCP server aggregating live engineering roles, salary medians, tech stacks, and hiring velocity across Greenhouse, Lever, Ashby, SmartRecruiters, Workable, and Recruitee.
 - [Juicebox](https://juicebox.ai) - Candidate search tool using natural-language queries.
 - [HireLogic](https://hirelogic.com) - Interview analysis tool with AI-based scoring and feedback summaries.
 - [Paradox](https://www.paradox.ai) - Conversational recruiting assistant for screening and scheduling workflows.
